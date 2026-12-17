@@ -1,7 +1,15 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+
 html, 
 body {
     margin: 0;
     padding: 0;
+    width: 414px;
     font-family: "Source Sans 3", sans-serif;
 }
 
@@ -48,4 +56,70 @@ nav {
 #about {
     text-decoration: none;
     color: #090909;
+}
+
+.hero {
+    background-image: url("/images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    height: 293px;
+    padding: 0 20px 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.hero-date {
+    font-size: 0.75rem;
+    margin: 0;
+}
+
+.hero h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    line-height: 1.082;
+    margin: 0;
+}
+
+.hero-description {
+    margin: 0;
+}
+
+.blog-posts{
+    display: grid;
+    grid-template-columns: 1fr minmax(auto, 374px) 1fr;
+    margin-top: 34px;
+    margin-bottom: 27px;
+    row-gap: 41px;
+}
+
+.blog-post {
+    grid-column: 2;
+}
+
+.blog-post img {
+    display: block;
+    width: 100%;
+}
+
+.post-date {
+    font-size: 0.875rem;
+    margin-top: 14px;
+    margin-bottom: 0;
+    text-transform: uppercase;
+    color: #000000;
+}
+
+.post-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 0;
+    color: #141414;
+}
+
+.post-description {
+    margin: 0;
+    color: #505050;
 }
