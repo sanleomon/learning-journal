@@ -123,3 +123,41 @@ nav {
     margin: 0;
     color: #505050;
 }
+
+.view-more {
+    display: block;
+    margin: 0 auto;
+    font-weight: bold;
+    border: none;
+    text-decoration: underline;
+    background: none;
+    padding: 0;
+    font-family: inherit;
+    margin-bottom: 43px;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 105px;
+    background-color: #202020;
+    font-size: 0.75rem;
+    text-align: center;
+}
+
+.footer-title {
+    line-height: 1.082;
+    letter-spacing: -0.03em;
+    text-transform: capitalize;
+    color: #ECECEC;
+    font-weight: bold;
+    margin: 0;
+}
+
+.copyright {
+    margin: 3px 0 0;
+    line-height: 1.25;
+    text-transform: capitalize;
+    color: #D7D7D7;
+}
