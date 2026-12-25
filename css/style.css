@@ -9,13 +9,11 @@ html,
 body {
     margin: 0;
     padding: 0;
-    width: 414px;
     font-family: "Source Sans 3", sans-serif;
 }
 
 header {
     display: flex;
-    min-width: 414px;
     height: 59px;
     justify-content: space-between;
 }
@@ -63,8 +61,8 @@ nav {
     background-size: cover;
     background-position: center;
     color: white;
-    height: 293px;
-    padding: 0 20px 25px;
+    min-height: 293px;
+    padding: 20px 20px 25px;
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
@@ -89,7 +87,7 @@ nav {
 
 .blog-posts{
     display: grid;
-    grid-template-columns: 1fr minmax(auto, 374px) 1fr;
+    grid-template-columns: 20px 1fr 20px;
     margin-top: 34px;
     margin-bottom: 27px;
     row-gap: 41px;
@@ -160,4 +158,10 @@ footer {
     line-height: 1.25;
     text-transform: capitalize;
     color: #D7D7D7;
+}
+
+@media (max-width: 360px) {
+    #home {
+        margin-right: 12px;
+    }
 }
