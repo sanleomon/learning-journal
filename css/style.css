@@ -212,4 +212,36 @@ footer {
     .hero-description {
         max-width: 614.84px;
     }
+
+    .blog-posts{
+        grid-template-columns: repeat(3, 1fr);
+        margin-right: 53px;
+        margin-left: 53px;
+        margin-top: 53px;
+        column-gap: 26px;
+        row-gap: 46px;
+    }
+
+    .blog-post {
+        grid-column: auto;
+    }
+
+    .blog-post img {
+        height: 232px;
+        object-fit: cover;
+        border-radius: 3px;
+    }
+
+    .post-date {
+        margin-bottom: 14px;
+    }
+
+    .post-title {
+        line-height: 1.082;
+        margin-bottom: 9px;
+    }
+
+    .post-description {
+        line-height: 1.25;
+    }
 }
