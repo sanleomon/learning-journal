@@ -121,6 +121,10 @@ nav {
     color: #505050;
 }
 
+.extra-post {
+    display: none;
+}
+
 .view-more {
     display: block;
     margin: 0 auto;
@@ -243,5 +247,9 @@ footer {
 
     .post-description {
         line-height: 1.25;
+    }
+
+    .extra-post {
+        display: block;
     }
 }
