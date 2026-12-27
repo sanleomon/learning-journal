@@ -4,7 +4,6 @@
   box-sizing: border-box;
 }
 
-
 html, 
 body {
     margin: 0;
@@ -163,5 +162,34 @@ footer {
 @media (max-width: 360px) {
     #home {
         margin-right: 12px;
+    }
+}
+
+@media (min-width: 760px) {
+    header {
+        height: 83px;
+    }
+
+    .logo {
+        height: 34.25px;
+        width: 207px;
+        font-size: 20px;
+        margin-top: 24px;
+        margin-left: 53px;
+    }
+
+    .logo img {
+        height: 34.25px;
+        width: 34.25px;
+    }
+
+    nav {
+        margin-top: 31px;
+        margin-right: 53px;
+        font-size: 16px;
+    }
+
+    #home {
+        margin-right: 28px;
     }
 }
