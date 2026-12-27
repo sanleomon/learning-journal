@@ -192,4 +192,24 @@ footer {
     #home {
         margin-right: 28px;
     }
+
+    .hero {
+        min-height: 488px;
+        padding: 20px 53px 59px;
+        gap: 9px;
+        background-position-y: top;
+    }
+
+    .hero-date {
+        font-size: 1rem;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+        letter-spacing: -0.03em;
+    }
+
+    .hero-description {
+        max-width: 614.84px;
+    }
 }
