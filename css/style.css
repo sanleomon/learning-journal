@@ -219,9 +219,7 @@ footer {
 
     .blog-posts{
         grid-template-columns: repeat(3, 1fr);
-        margin-right: 53px;
-        margin-left: 53px;
-        margin-top: 53px;
+        margin: 53px 53px 31px;
         column-gap: 26px;
         row-gap: 46px;
     }
@@ -251,5 +249,10 @@ footer {
 
     .extra-post {
         display: block;
+    }
+
+    .view-more {
+        font-size: 0.875rem;
+        margin-bottom: 51px;
     }
 }
